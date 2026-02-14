@@ -1,0 +1,11 @@
+.controller.custom {
+    background: url("PASTE_YOUR_DIRECT_PNG_LINK_HERE") no-repeat center;
+    background-size: contain;
+    width: 800px;
+    height: 500px;
+}
+
+.controller.custom .base {
+    display: none;
+}
+ 
